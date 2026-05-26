@@ -15,7 +15,7 @@ A React + TypeScript weather app that shows current conditions and a 5-day forec
 ## Tech Stack
 
 - React + TypeScript (Vite)
-- OpenWeatherMap API (free tier)
+- Open-Meteo API (free, no API key required)
 - Axios
 
 ## Getting Started
@@ -25,21 +25,16 @@ A React + TypeScript weather app that shows current conditions and a 5-day forec
    npm install
    ```
 
-2. Get a free API key from [OpenWeatherMap](https://openweathermap.org/api)
-
-3. Create a `.env` file in the root:
-   ```
-   VITE_OPENWEATHER_API_KEY=your_api_key_here
-   ```
-
-4. Start the dev server:
+2. Start the dev server:
    ```sh
    npm run dev
    ```
 
+No API key or account needed — Open-Meteo is completely free and open.
+
 ## Deployment
 
-This project is deployed via GitHub Pages using the `gh-pages` package.
+Deployed via GitHub Pages:
 
 ```sh
 npm run deploy
