@@ -18,7 +18,7 @@ export default function SearchBar({ onSearch, loading }: Props) {
     <form className="search-bar" onSubmit={handleSubmit}>
       <input
         type="text"
-        placeholder="Enter a city..."
+        placeholder="City or City, State (e.g. Bellevue, NE)"
         value={value}
         onChange={(e) => setValue(e.target.value)}
         disabled={loading}
